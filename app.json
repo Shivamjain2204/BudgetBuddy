@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Budget Buddy",
+    "slug": "budget-buddy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#16A34A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "budgetbuddy",
+    "backgroundColor": "#0B0F14",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Budget Buddy to read bill photos so AI can fill in the expense.",
+          "cameraPermission": "Allow Budget Buddy to take bill photos so AI can fill in the expense."
+        }
+      ]
+    ]
+  }
+}
