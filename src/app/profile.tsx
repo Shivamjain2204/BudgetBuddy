@@ -10,8 +10,8 @@ import { supabase } from '../lib/supabase';
 import { space, useColors, useTheme, useThemedStyles, type ThemeColors, type ThemeMode } from '../lib/theme';
 
 const THEME_OPTIONS: { mode: ThemeMode; label: string }[] = [
-  { mode: 'dark', label: '🌙 Dark' },
   { mode: 'light', label: '☀️ Light' },
+  { mode: 'dark', label: '🌙 Dark' },
   { mode: 'system', label: '📱 System' },
 ];
 

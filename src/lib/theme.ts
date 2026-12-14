@@ -18,7 +18,7 @@ export type ThemeColors = {
   ai: string;
 };
 
-// Dark theme (default)
+// Dark theme
 export const darkColors: ThemeColors = {
   bg: '#0B0F14',
   card: '#151B23',
@@ -35,7 +35,7 @@ export const darkColors: ThemeColors = {
   ai: '#C084FC', // purple for AI features
 };
 
-// Light theme: soft grey background instead of pure white, easier on the eyes
+// Light theme (default): soft grey background instead of pure white, easier on the eyes
 export const lightColors: ThemeColors = {
   bg: '#F1F4F8',
   card: '#FFFFFF',
@@ -68,15 +68,15 @@ type ThemeState = {
 };
 
 const ThemeContext = createContext<ThemeState>({
-  mode: 'dark',
-  isDark: true,
-  colors: darkColors,
+  mode: 'light',
+  isDark: false,
+  colors: lightColors,
   setMode: () => {},
 });
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const system = useColorScheme(); // the phone's own setting
-  const [mode, setModeState] = useState<ThemeMode>('dark');
+  const [mode, setModeState] = useState<ThemeMode>('light'); // default for new users
 
   // Load the saved choice
   useEffect(() => {
